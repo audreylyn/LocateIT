@@ -1,0 +1,136 @@
+@import 'tailwindcss';
+
+/* Preline UI */
+@import "../../node_modules/preline/variants.css";
+@source "../../node_modules/preline/dist/*.js";
+
+/* Plugins */
+@plugin "@tailwindcss/forms";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.input-glow:focus {
+    outline: none;
+    border-color: rgb(59, 130, 246);
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.search-bar {
+    @apply block w-full rounded-lg border border-gray-200 ps-9 pe-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 focus:border-blue-500 focus:ring-blue-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-200;
+}
+
+.modal {
+    @apply m-3 mt-0 flex min-h-[calc(100%-3.5rem)] items-center justify-center p-4 opacity-0 transition-all duration-300 hs-overlay-open:mt-7 hs-overlay-open:opacity-100;
+}
+
+.image-equipment {
+    @apply h-56 w-full rounded-lg object-cover border border-gray-200 dark:border-neutral-800 md:h-64;
+}
+
+.close-btn {
+    @apply inline-flex size-8 items-center justify-center rounded-md text-gray-500 hover:bg-gray-100 hover:text-gray-700 focus:outline-hidden dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-neutral-200;
+}
+
+.input-title {
+    @apply mb-1 block text-sm font-medium text-gray-700 dark:text-neutral-300;
+}
+
+.input-wrapper {
+    @apply w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-800;
+}
+
+.input-border {
+    @apply w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-800;
+}
+
+.input-text {
+    @apply w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400;
+}
+
+.dropdown {
+    @apply appearance-none bg-white border border-gray-300 rounded-lg px-4 py-2 pr-8 text-gray-700;
+}
+
+.dropdown-v2 {
+    @apply w-full rounded-lg border border-gray-200 bg-white px-3 py-2.5 text-sm text-gray-800;
+}
+
+
+.show-entries {
+    @apply h-9 w-20 rounded-lg border border-gray-200 bg-white px-2 text-sm text-gray-700 focus:border-blue-500 focus:ring-blue-500 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-300;
+}
+
+.section-card {
+    @apply rounded-xl border border-gray-200 bg-white p-6 shadow-sm dark:bg-neutral-900 dark:border-neutral-800;
+}
+
+.btn-primary{
+    @apply inline-flex items-center gap-x-2 rounded-lg border border-gray-200 bg-white px-4 py-2.5 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-hidden dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center gap-x-2 rounded-lg bg-[#0B285C] px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:opacity-90 focus:outline-hidden;
+}
+
+.column-title {
+    @apply px-4 py-3 text-start text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-neutral-400;
+}
+
+.column-data {
+    @apply px-4 py-4 text-sm text-gray-700 dark:text-neutral-300;
+}
+
+.action-container {
+    @apply flex items-center gap-3 text-gray-500 dark:text-neutral-400;
+}
+
+.action-icon {
+    @apply hover:text-gray-700 dark:hover:text-neutral-200;
+}
+
+.page-btn {
+    @apply inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-medium text-[#224165] shadow-sm hover:bg-gray-100 focus:outline-hidden;
+}
+
+.cancel-btn {
+    @apply inline-flex items-center justify-center rounded-lg border border-gray-200 bg-white px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-hidden dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800;
+}
+
+.add-btn {
+    @apply inline-flex items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 focus:outline-hidden;
+}
+
+.import-btn {
+    @apply inline-flex items-center gap-x-2 rounded-lg border bg-[#0B285C] px-3 py-2 text-xs font-medium text-white dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800;
+}
+
+/* chips */
+.working-chip {
+    @apply inline-flex items-center rounded-full bg-blue-100 px-2.5 py-1 text-xs font-medium text-blue-700 dark:bg-blue-800/30 dark:text-blue-400;
+}
+
+
+.image-upload {
+    @apply block w-full cursor-pointer rounded-lg border border-gray-200 bg-white px-3 py-2.5 text-sm text-gray-800 file:me-4 file:rounded-md file:border-0 file:bg-gray-100 file:px-3 file:py-2 file:text-sm file:font-medium hover:file:bg-gray-200 dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-200 dark:file:bg-neutral-800 dark:hover:file:bg-neutral-700;
+}
+
+.equipment-details-title {
+    @apply text-sm text-gray-500 dark:text-neutral-400;
+}
+
+.equipment-details-subtitle {
+    @apply mt-1 font-medium text-gray-800 dark:text-neutral-200;
+}
